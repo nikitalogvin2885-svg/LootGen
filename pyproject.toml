@@ -1,0 +1,14 @@
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+select = ["E", "F", "W", "I"]
+fix = true
+ignore = []
+
+exclude = [
+    ".venv",
+    ".git",
+    "__pycache__",
+]
+
+dummy-variable-rgx = "^(_|unused_)"
